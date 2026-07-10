@@ -50,7 +50,6 @@
 		)
 		(capping no)
 		(filling no)
-		(zone_defaults)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_5755f5ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
@@ -20417,22 +20416,22 @@
 		(layer "Edge.Cuts")
 		(uuid "60ef9e9e-0db4-4990-8ae3-8c160cba0d10")
 	)
-	(gr_text "OT: Shailesh\n"
-		(at 76.5 116.5 90)
+	(gr_text "keychu ^{Rev 1.0}\ndesigned by ssh_shailesh"
+		(at 208 124 60)
 		(layer "F.SilkS")
-		(uuid "c85f5472-2a70-443f-b6e0-11e12e92559f")
+		(uuid "76188ff2-deaa-4d4c-932d-0b2d8494ff21")
 		(effects
 			(font
 				(size 1 1)
 				(thickness 0.1)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 	)
-	(gr_text "OT: Shailesh"
-		(at 75.25 116.5 270)
+	(gr_text "keychu ^{Rev 1.0}\ndesigned by ssh_shailesh"
+		(at 208 124 60)
 		(layer "B.SilkS")
-		(uuid "56183a40-3015-4992-afc9-5e5dcdb42f63")
+		(uuid "ca9118cc-8671-4614-8124-499631d8059d")
 		(effects
 			(font
 				(size 1 1)
