@@ -18,7 +18,7 @@ the kb pcb is designed to be reversible, you need to jump the pads based on whic
 
 #### PCB
 
-![keyboard_pcb_image](images/kbschematic.png)
+![keyboard_pcb_image](images/kbpcb.png)
 
 ### Display
 
