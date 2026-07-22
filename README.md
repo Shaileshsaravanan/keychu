@@ -1,41 +1,24 @@
 # keychu
 
-keychu is a custom, ultra-low-profile wireless split mechanical keyboard. It is designed to be a highly portable, ergonomic daily driver. Most split keyboards are bulky, wired, or rely on overpriced, and the ones with displays have hard-to-source components like the nice!view display.
-
-keychu is built from the ground up to be ultra-slim and wireless. It runs on rechargeable LiPo batteries over Bluetooth with highly optimized battery life.
+xiao esp32s3 based wireless corne split kb with oled display.
+42 keys, standard corne layout.
 
 ## Schematics + PCB
 
-designed using KiCad.
+Designed using KiCad.
 
-### Keyboard
+| Schematic                          | PCB Layout             | 3D PCB                     |
+| ---------------------------------- | ---------------------- | -------------------------- |
+| ![schematic](images/schematic.png) | ![pcb](images/pcb.png) | ![pcb3d](images/pcb3d.png) |
 
-the kb pcb is designed to be reversible, you need to jump the pads based on which side is being used.
+## CAD
 
-#### Schematic
+I am using cnc'd acrylic transparent sheets to keep a minimal and clean look.
 
-![keyboard_schematic_image](images/kbschematic.png)
-
-#### PCB
-
-![keyboard_pcb_image](images/kbpcb.png)
-
-### Display
-
-due to global nice!view stock shortages and it being difficult to source, the PCB features a custom-routed breakout board specifically for the ultra-low-power LS011B7DH03 Sharp Memory display.
-
-#### Schematic
-
-![display_schematic_image](images/displayschematic.png)
-
-#### PCB
-
-![display_pcb_image](images/displaypcb.png)
+| Top View                   | Side View                    | Bottom View                      |
+| -------------------------- | ---------------------------- | -------------------------------- |
+| ![3dtop](images/3dtop.png) | ![3dside](images/3dside.png) | ![3dbottom](images/3dbottom.png) |
 
 ## BOM
 
-you can find the detailed bill of materials [here](bom.md)
-
-## Firmware
-
-keychu runs on ZMK firmware, optimized for ultra-low latency wireless performance and extreme battery life.
+you can find the detailed bill of materials [here](bom.csv)
